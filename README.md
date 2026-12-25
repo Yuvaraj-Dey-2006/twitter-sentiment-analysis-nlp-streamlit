@@ -1,6 +1,7 @@
 # 📊 NLP Twitter Sentiment Analytics Streamlit Portal
 
 An end-to-end Natural Language Processing (NLP) repository for Twitter sentiment classification, featuring automated text preprocessing, multi-model evaluation, and an interactive Streamlit analytics dashboard.
+Live link: [Twitter Sentiment Analysis WebApp](https://twitter-sentiment-analysis-nlp-app-dczxyfpffrd36bprjrc95a.streamlit.app/)  👈
 
 ---
 
@@ -63,8 +64,8 @@ An end-to-end Natural Language Processing (NLP) repository for Twitter sentiment
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/nlp-sentiment-analytics-portal.git
-cd nlp-sentiment-analytics-portal
+git clone https://github.com/Yuvaraj-Dey-2006/twitter-sentiment-analysis-nlp-streamlit.git
+cd twitter-sentiment-analysis-nlp-streamlit
 ```
 
 ### 2. Set Up Virtual Environment
