@@ -91,6 +91,13 @@ pip install -r requirements.txt
 streamlit run deployment.py
 ```
 
+## 📚 Dataset Credits
+
+The training and evaluation datasets used in this project are sourced from Kaggle:
+
+- **Dataset Title:** [Twitter Entity Sentiment Analysis](https://www.kaggle.com/datasets/jp797498e/twitter-entity-sentiment-analysis)
+- **Author:** [passionate-nlp (`jp797498e`) on Kaggle](https://www.kaggle.com/jp797498e)
+
 ---
 
 ## 🛡️ License & Copyright Notice
